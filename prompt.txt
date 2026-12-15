@@ -1,0 +1,1 @@
+Build a deterministic paper-trading bot for the make.fun Pump.fun 6H Paper Sprint (Dec 15) bounty: fresh strategy from own analysis of the dev data, test with grade-local, submit only if checks pass. Work all free bounties autonomously, skip paid ones.
